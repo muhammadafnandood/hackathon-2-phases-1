@@ -1,0 +1,5 @@
+# Python requirements for Todo CLI Application
+# Minimum Python version: 3.6+
+
+# No external dependencies needed - using standard library only
+# argparse, json, os, sys are all part of the standard library
